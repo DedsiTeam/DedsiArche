@@ -4,7 +4,7 @@
 
 ## 启动
 
-前置条件：Docker Desktop（Linux 容器）、.NET 10 SDK、JDK 26、全局 Maven、Bun；准备 `DedsiArche.AppHost/appsettings.json`。使用配置目录中的已有数据，不初始化新的开发库。
+前置条件：Docker Desktop（Linux 容器）、.NET 10 SDK、JDK 25、全局 Maven、Bun；准备 `DedsiArche.AppHost/appsettings.json`。使用配置目录中的已有数据，不初始化新的开发库。
 
 Windows 配置模板为 `DedsiArche.AppHost/appsettings.example.json`。当前 Mac 配置模板为 `DedsiArche.AppHost/appsettings.mac.example.json`，PostgreSQL 和 Redis 数据目录分别为 `/Users/cohen/Cohen/Dockers/PostgreSql/DedsiArcheDB`、`/Users/cohen/Cohen/Dockers/Redis/DedsiArche`。将对应模板复制为同目录的 `appsettings.json`，填写已有数据库、Redis 凭据与 JWT 密钥，并先恢复对应数据文件。启动脚本在缺少 `appsettings.json` 时会复制当前系统的模板并停止，提示填写凭据；已有配置不会被覆盖。两个入口最终均读取 `appsettings.json`，在系统之间复制配置时需自行调整数据路径。
 

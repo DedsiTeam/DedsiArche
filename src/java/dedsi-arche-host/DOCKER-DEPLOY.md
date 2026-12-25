@@ -6,7 +6,7 @@
 
 ## 打包镜像
 
-构建机器需要 JDK 26、Maven 和 Docker（Linux 容器模式）。
+构建机器需要 JDK 25、Maven 和 Docker（Linux 容器模式）。
 
 ```powershell
 mvn package -pl dedsi-arche-host -am "-Dmaven.test.skip=true"

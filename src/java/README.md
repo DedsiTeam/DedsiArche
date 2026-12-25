@@ -22,7 +22,7 @@
 
 一个 Host + 多业务模块的 Maven Archetype 模板。初始仅包含 User 领域。
 
-技术栈：Java 26、Spring Boot 4.1.2、Spring Data JPA/Hibernate、Spring Security JWT、PostgreSQL、Redis。
+技术栈：Java 25、Spring Boot 4.1.2、Spring Data JPA/Hibernate、Spring Security JWT、PostgreSQL、Redis。
 目录：dedsi-arche-common（基础类型）、dedsi-arche-system（用户业务）、dedsi-arche-host（唯一启动入口）。
 领域在每层下组织：system/api/users、system/domain/users、system/infrastructure/users。
 API 编排用例和转换 DTO，不设 Application、DO 或 ApiMapper。
@@ -39,7 +39,7 @@ API 编排用例和转换 DTO，不设 Application、DO 或 ApiMapper。
 cd src/java
 ```
 
-安装全局 Maven（当前验证版本 3.10.0），将其 bin 目录加入 PATH，配置 JAVA_HOME 为 JDK 26。使用 `mvn --version` 确认安装成功，启动 Docker Desktop，然后执行：
+安装全局 Maven（当前验证版本 3.10.0），将其 bin 目录加入 PATH，配置 JAVA_HOME 为 JDK 25。使用 `mvn --version` 确认安装成功，启动 Docker Desktop，然后执行：
 
 ```powershell
 ..\scripts\init-local.ps1
@@ -53,7 +53,7 @@ cd src/java
 
 ### IDEA 直接启动
 
-在 IDEA 中直接打开 `src/java` 并导入其中的 `pom.xml`，选择 JDK 26，可直接运行 `DedsiArcheApplication` 主类，或选择 `DedsiArche Local` 点击 Run 或 Debug。
+在 IDEA 中直接打开 `src/java` 并导入其中的 `pom.xml`，选择 JDK 25，可直接运行 `DedsiArcheApplication` 主类，或选择 `DedsiArche Local` 点击 Run 或 Debug。
 如果打开整个仓库，请导入 `src/java/pom.xml`，并将 Spring Boot 运行配置的工作目录设置为 `$PROJECT_DIR$/src/java`；共享配置位于 `src/java/.run`，需确认已加载。直接打开 `src/java` 时，共享配置中的 `$PROJECT_DIR$` 无需调整。
 应用会从当前工作目录或其父目录加载 `.env` 中的数据库、Redis 和 JWT 密钥，支持工作目录为后端根目录 `src/java` 或 Host 模块目录，无需手工复制密码。运行配置中的同名环境变量会优先于 `.env`，请移除过期的密码配置。
 启动前确保 Docker Desktop 与 Aspire 管理的依赖正在运行，并先停止 Aspire 中的 dedsi-arche-host，释放 11518 端口。

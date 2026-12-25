@@ -1,12 +1,12 @@
 # 模块化单体 Web API
 
-Java 26 / Spring Boot 4.1.2 / Spring Data JPA + Hibernate / PostgreSQL / Spring Security JWT / Redis。
+Java 25 / Spring Boot 4.1.2 / Spring Data JPA + Hibernate / PostgreSQL / Spring Security JWT / Redis。
 
 ## 本地启动（PowerShell）
 
 以下命令针对模板生成的独立项目，在包含父 `pom.xml` 和 `scripts` 的项目根目录执行。在 DedsiArche 源仓库中，先执行 `cd src/java`，并将下文命令中的 `.\scripts\` 替换为 `..\scripts\`，因为源仓库的公共脚本位于 `src/scripts`。
 
-准备 JDK 26，令 JAVA_HOME 指向 JDK 目录。安装全局 Maven（当前验证版本 3.10.0），将其 bin 目录加入 PATH，使用 `mvn --version` 确认安装成功，启动 Docker Desktop。
+准备 JDK 25，令 JAVA_HOME 指向 JDK 目录。安装全局 Maven（当前验证版本 3.10.0），将其 bin 目录加入 PATH，使用 `mvn --version` 确认安装成功，启动 Docker Desktop。
 
 ```powershell
 .\scripts\init-local.ps1

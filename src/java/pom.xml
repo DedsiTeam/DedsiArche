@@ -16,7 +16,7 @@
   <name>DedsiArche</name>
   <description>模块化单体 Web API 模板</description>
   <properties>
-    <java.version>26</java.version>
+    <java.version>25</java.version>
     <springdoc.version>3.2.0</springdoc.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
   </properties>
